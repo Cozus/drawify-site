@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Drawify · Google Play</title>
+<meta property="og:site_name" content="Drawify">
+<meta property="og:title" content="Drawify · To-do list in real drawers">
+<meta property="og:image" content="https://drawify.cozus.net/og.png">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .go { text-align: center; padding-top: 80px; }
+  .go img { width: 88px; height: 88px; border-radius: 22px; }
+  .btn { display: block; max-width: 360px; margin: 28px auto 0; min-height: 56px; line-height: 56px; border-radius: 18px; font-weight: 800; font-size: 17px; text-decoration: none; background: var(--accent); color: #231F1D; }
+  .hint { color: var(--sub); font-size: 14px; max-width: 360px; margin: 14px auto 0; }
+</style>
+</head>
+<body>
+<main class="go">
+  <img src="apple-touch-icon.png" alt="Drawify">
+  <a id="go" class="btn" rel="noreferrer noopener" href="https://play.google.com/store/apps/details?id=com.cozus.drawify">Google Play</a>
+  <p id="hint" class="hint"></p>
+</main>
+<script src="get.js"></script>
+<script src="play.js"></script>
+</body>
+</html>

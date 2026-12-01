@@ -3,9 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://legal.cozus.net/">
-<title>Drawify</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Drawify · To-do list in real drawers</title>
+<meta name="description" content="A cozy to-do list in real drawers: notes, reminders, shared dressers, 7 materials and home screen widgets. · Yapılacakların, gerçek çekmecelerde.">
+<meta property="og:site_name" content="Drawify">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Drawify · To-do list in real drawers">
+<meta property="og:description" content="Build a dresser, open a drawer, tick your tasks.">
+<meta property="og:image" content="https://drawify.cozus.net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .home { text-align: center; padding-top: 12px; }
+  .logo { width: 88px; height: 88px; border-radius: 22px; }
+  .home h1 { font-size: 34px; margin: 18px 0 8px; }
+  .home h1 span { display: block; color: var(--accent); }
+  .home .lead { color: var(--sub); max-width: 460px; margin: 0 auto 22px; }
+  .hero { width: 100%; max-width: 420px; height: auto; margin: 4px auto 18px; display: block; border-radius: 22px; }
+  .btn { display: block; max-width: 360px; margin: 0 auto; min-height: 56px; line-height: 56px; border-radius: 18px; font-weight: 800; font-size: 17px; text-decoration: none; background: var(--accent); color: #231F1D; }
+  .hint { color: var(--sub); font-size: 14px; max-width: 360px; margin: 14px auto 0; }
+  footer { text-align: center; margin-top: 40px; font-size: 14px; }
+  footer a { margin: 0 10px; }
+</style>
 </head>
-<body><a href="https://legal.cozus.net/">Drawify</a></body>
+<body>
+<main>
+<section class="home">
+  <img class="logo" src="apple-touch-icon.png" alt="Drawify">
+  <h1><span id="h1a" style="color:var(--text)">Your to-do list,</span><span id="h1b">in real drawers</span></h1>
+  <p id="lead" class="lead"></p>
+  <img class="hero" src="hero.png" alt="">
+  <a id="get" class="btn" rel="noreferrer noopener" href="https://play.google.com/store/apps/details?id=com.cozus.drawify">Get it on Google Play</a>
+  <p id="hint" class="hint"></p>
+</section>
+<footer><a id="privacy" href="https://legal.cozus.net/privacy.html">Privacy</a> · <a id="terms" href="https://legal.cozus.net/terms.html">Terms</a> · <a href="mailto:support@cozus.net">support@cozus.net</a></footer>
+</main>
+<script src="get.js"></script>
+<script src="home.js"></script>
+</body>
 </html>
